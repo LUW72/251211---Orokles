@@ -2,6 +2,7 @@ package program;
 
 import modell.Henger;
 
+import java.util.ArrayList;
 import java.util.List;
 
 public class HengerProgram
@@ -10,8 +11,10 @@ public class HengerProgram
 
     public static void main(String[] args)
     {
-
+        new HengerProgram().run();
     }
+
+    public HengerProgram() { }
 
     public double atlagTerfogat()
     {
@@ -21,7 +24,7 @@ public class HengerProgram
     {
         return 0.0;
     };
-    
+
     public void run()
     {
 
@@ -29,7 +32,7 @@ public class HengerProgram
 
     private List<Henger> lista()
     {
-        return hengerek;
+        return new ArrayList<>();
     }
 
 }

@@ -12,8 +12,7 @@ public class TomorHenger extends Henger
 
     public TomorHenger(double sugar, double magassag)
     {
-        super(sugar, magassag);
-        this.fajsuly = 1;
+        this(sugar, magassag, 1);
     }
 
     public double getFajsuly()

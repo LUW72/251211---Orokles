@@ -13,8 +13,8 @@ public class LyukasHenger extends TomorHenger
 
     public LyukasHenger(double sugar, double magassag, double falvastagsag)
     {
-        super(sugar, magassag);
-        this.falvastagsag = falvastagsag;
+        this(sugar, magassag, 1, falvastagsag);
+        //this.falvastagsag = falvastagsag;
     }
 
     public double getFalvastagsag()
