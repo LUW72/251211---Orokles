@@ -23,11 +23,16 @@ public class TomorHenger extends Henger
     public double suly()
     {
         return super.terfogat() * fajsuly;
+
     }
 
+
+
     @Override
-    public String toString() {
-        return "TomorHenger{" +
+    public String toString()
+    {
+        String s = super.toString();
+        return s + " TomorHenger{" +
                 "fajsuly=" + fajsuly +
                 '}';
     }

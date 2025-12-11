@@ -25,12 +25,17 @@ public class LyukasHenger extends TomorHenger
     @Override
     public double terfogat()
     {
-        return 0.0;
+        double teljesV = super.terfogat();
+        double belsoV = new Henger(this.getSugar()-this.falvastagsag,this.getMagassag() ).terfogat();
+        Henger.hengerDarabcsokkent();
+        return teljesV - belsoV;
     }
 
     @Override
-    public String toString() {
-        return "Cso{" +
+    public String toString()
+    {
+        String s = super.toString();
+        return s +" Cso{" +
                 "falvastagsag=" + falvastagsag +
                 '}';
     }

@@ -23,6 +23,11 @@ public class Henger
         return Math.pow(sugar, 2) * Math.PI * magassag;
     }
 
+    protected static void hengerDarabcsokkent()
+    {
+        Henger.hengerDarab--;
+    }
+
     @Override
     public String toString()
     {

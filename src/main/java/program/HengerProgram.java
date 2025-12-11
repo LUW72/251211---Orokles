@@ -20,28 +20,40 @@ public class HengerProgram
 
     public double atlagTerfogat()
     {
-        return 0.0;
+        double terfogatSzum = 0;
+        for (Henger henger : hengerek)
+        {
+            terfogatSzum += henger.terfogat();
+        }
+        return terfogatSzum / Henger.getHengerDarab();
     };
     public double csovekSulya()
     {
-        return 0.0;
+        double lyukasHengerekSulya = 0;
+        for (Henger henger : hengerek)
+        {
+            if (henger instanceof LyukasHenger)
+            {
+                lyukasHengerekSulya += ((LyukasHenger) henger).suly();
+            }
+        }
+
+        return lyukasHengerekSulya;
     };
 
     public void run()
     {
-        Henger h1 = new Henger(2, 5);
-        Henger h2 = new Henger(3, 10);
-        Henger th1 = new TomorHenger(2, 6, .2);
-        Henger th2 = new TomorHenger(5, 2 );
-        Henger lyh1 = new LyukasHenger(2, 5, 2, 0.2);
-        Henger lyh2 = new LyukasHenger(7, 15, 12);
+        hengerek.add(new Henger(1, 1));
+        hengerek.add(new Henger(1, 1));
+        hengerek.add(new TomorHenger(1, 1 ));
+        hengerek.add(new TomorHenger(1, 1, .5));
+        hengerek.add(new LyukasHenger(1, 1, 1,.5));
+        hengerek.add(new LyukasHenger(1, 1, .5, 0.3));
 
-        hengerek.add(h1);
-        hengerek.add(h2);
-        hengerek.add(th1);
-        hengerek.add(lyh1);
+        //System.out.println("V: " + hengerek.get(3).terfogat());
 
         int db = Henger.getHengerDarab();
+
         System.out.println("Hengerek: ");
         for (Henger henger : hengerek)
         {
@@ -51,6 +63,8 @@ public class HengerProgram
         System.out.printf("\n\tA hengerek átlagos térfogata: %10.2f%n", atlagTerfogat());
 
         System.out.printf("\tA csövek/lyukas hengerek súlya: %8.2f%n", csovekSulya());
+
+        System.out.println("\nÖssz db: " + db);
 
     }
 
